@@ -1,6 +1,6 @@
 # Privacy Policy for Remote Desktop Commander
 
-**Last updated: September 24, 2026**
+**Last updated: December 1, 2026**
 
 ## Introduction
 
@@ -96,6 +96,21 @@ OpenAI uses conversion data to provide advertising measurement and attribution. 
 
 Where applicable law requires consent for advertising measurement, we use these technologies only after the required consent and stop making affected personal data available for this purpose when that consent is withdrawn or an applicable opt-out or objection must be honored.
 
+### Advertising Measurement (Google Ads and Microsoft Advertising)
+
+We may also use Google Ads and Microsoft Advertising conversion measurement for the same purpose. Server-side conversion events are reported only when a Google or Microsoft advertising click identifier is available from a marketing-consented advertising journey, stored in the first-party `dc_adclick` cookie described in our [Cookie Policy](https://legal.desktopcommander.app/#/cookie_policy).
+
+Conversion events sent to Google or Microsoft may include:
+
+- **Conversion event and timestamp**: For example, account registration, first verified device, first tool use, or first paid subscription
+- **Advertising click identifier**: The Google (`gclid`, `gbraid` or `wbraid`) or Microsoft (`msclkid`) click identifier
+- **Pseudonymous event identifier**: A SHA-256 hash derived from our internal Desktop Commander user ID, used to avoid duplicate reports
+- **Conversion value**: For a paid subscription, its amount and currency
+
+We do **not** send email addresses, or hashes of them, to Google or Microsoft for advertising measurement. As with OpenAI Ads, we do **not** send tool names, tool arguments, tool results, prompts, commands, file contents, file paths, or other contents of your connected device as advertising conversion data.
+
+Google and Microsoft use conversion data to provide advertising measurement and attribution. Except where restricted processing applies, Desktop Commander and Google or Microsoft may each act as independent controllers for this data. See [Google's Privacy Policy](https://policies.google.com/privacy) and the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement). The consent and opt-out rules described above for OpenAI Ads apply in the same way.
+
 ### Error Tracking (Sentry)
 
 We use Sentry to monitor and fix errors in both client and server applications:
@@ -182,6 +197,8 @@ We use the following third-party services to provide and improve the Service:
 | **Sentry** | Error monitoring | Error reports, stack traces, user context | [sentry.io/privacy](https://sentry.io/privacy) |
 | **OpenAI** | Advertising measurement and conversion attribution | Conversion events, pseudonymous hashed account identifiers, advertising attribution identifiers, and where enabled and permitted, hashed matching data | [openai.com/policies/privacy-policy](https://openai.com/policies/privacy-policy/) |
 | **Google** | OAuth authentication (optional) | Email, name, profile picture (if you choose Google sign-in) | [policies.google.com/privacy](https://policies.google.com/privacy) |
+| **Google (Google Ads)** | Advertising measurement and conversion attribution | Conversion events, advertising click identifiers, pseudonymous event identifiers, conversion values | [policies.google.com/privacy](https://policies.google.com/privacy) |
+| **Microsoft (Microsoft Advertising)** | Advertising measurement and conversion attribution | Conversion events, advertising click identifiers, pseudonymous event identifiers, conversion values | [privacy.microsoft.com/privacystatement](https://privacy.microsoft.com/privacystatement) |
 
 ## How We Use Your Data
 
@@ -205,7 +222,7 @@ We use your data for the following purposes:
 - Protect against abuse
 
 **Advertising measurement:**
-- Measure whether advertising leads to account registration, device setup, or product use
+- Measure whether advertising leads to account registration, device setup, product use, or a paid subscription
 - Attribute eligible conversions to advertising campaigns
 
 **Communication:**
@@ -272,7 +289,7 @@ You can view your account information, connected devices, and active sessions th
 ### Advertising Measurement Choices
 
 - You can manage marketing and advertising measurement cookies through **Cookie Settings** on our website.
-- Where applicable law gives you a right to withdraw consent, opt out, or object to this processing, we will honor that choice and stop sending affected personal data to OpenAI where required.
+- Where applicable law gives you a right to withdraw consent, opt out, or object to this processing, we will honor that choice and stop sending affected personal data to OpenAI, Google or Microsoft where required.
 - You can also contact support@desktopcommander.app to exercise applicable privacy rights.
 
 ### Export Your Data
@@ -287,6 +304,7 @@ The Service is operated from servers that may be located in the United States an
 - PostHog: Data stored in EU region (eu.i.posthog.com)
 - Sentry: Standard Contractual Clauses for international transfers
 - OpenAI: Conversion data is handled under OpenAI's Ad Tools terms and data protection commitments, including applicable international transfer safeguards
+- Google and Microsoft: Conversion data is handled under their advertising terms and data protection commitments, including applicable international transfer safeguards
 
 ## Children
 
