@@ -1,6 +1,6 @@
 # Cookie Policy - Desktop Commander
 
-**Last updated:** September 24, 2026
+**Last updated:** December 1, 2026
 
 ## What are cookies?
 
@@ -38,9 +38,11 @@ These cookies and related measurement technologies help us understand whether in
 **Examples include:**
 - The OpenAI Ads measurement pixel, which is loaded only after marketing consent
 - `dc_oppref`, a first-party cookie that stores an OpenAI advertising click identifier for up to 30 days so a later conversion can be attributed to the relevant advertising interaction
-- Other advertising measurement cookies that may be set by the OpenAI Ads pixel and are listed in the Cookie Declaration below
+- Google Ads and Microsoft Advertising measurement tags, loaded through Google Tag Manager only after marketing consent
+- `dc_adclick`, a first-party cookie that stores a Google Ads or Microsoft Advertising click identifier, with the campaign details and landing page of that visit, for up to 90 days so a later conversion can be attributed to the relevant advertising interaction
+- Other advertising measurement cookies that may be set by these advertising tags and are listed in the Cookie Declaration below
 
-We only load marketing measurement technologies or set `dc_oppref` after you give marketing consent. You can withdraw that consent at any time through **Cookie Settings**. Withdrawing consent prevents future loading of marketing measurement technologies; you can also delete existing cookies through your browser settings.
+We only load marketing measurement technologies or set `dc_oppref` or `dc_adclick` after you give marketing consent. You can withdraw that consent at any time through **Cookie Settings**. Withdrawing consent prevents future loading of marketing measurement technologies; you can also delete existing cookies through your browser settings.
 
 For information about server-side advertising conversion measurement associated with Remote Desktop Commander, see the [Remote Desktop Commander Privacy Policy](https://legal.desktopcommander.app/#/remote_privacy_policy).
 
