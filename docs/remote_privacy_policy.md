@@ -1,6 +1,8 @@
 # Privacy Policy for Remote Desktop Commander
 
-**Last updated: September 24, 2026**
+**Last updated: [to be confirmed]**
+
+**Effective: [to be confirmed following advance notice]**
 
 ## Introduction
 
@@ -37,21 +39,29 @@ When you connect devices to the Service:
 - **Device status**: Online/offline status and last seen timestamp
 - **Device authentication tokens**: Secure tokens for device authorization
 
-### Tool Execution Data
+### Device Execution Data
 
-When you execute remote tools through the Service:
+When a tool performs an operation on your connected device, such as reading or editing a file or executing a command, we may temporarily process its inputs and outputs to execute your request, synchronize between your systems and deliver the results to your AI client. This may include file paths, file contents, commands, command arguments and execution results.
 
-- **Tool name**: The name of the tool being executed
-- **Tool arguments**: Parameters passed to the tool (may contain file paths, code, or other data you submit)
-- **Tool results**: Output from tool execution
-- **Execution metadata**: Timestamps, status (pending/executing/completed/failed), timeout settings
-- **Error messages**: If a tool execution fails
+Any temporary service-side copies of these inputs and outputs are automatically deleted once no longer necessary for those purposes (typically seconds to minutes, including when a result must be held for later retrieval). We do not retain, analyze or use this content for any other purpose, including analytics, product improvement or AI model training.
 
-**Important**: Tool arguments and results may contain sensitive data depending on what you execute. This data is stored **only for the duration necessary to execute the request and synchronize between your systems** (typically seconds to minutes). Once the tool execution is complete and the result has been delivered to the requesting client, the tool arguments and results are automatically removed from our systems. We do not retain, analyze, or use this data for any other purposes.
+### Usage and Operational Analytics
 
-### Analytics Data (PostHog)
+We collect operational metadata to understand how our tools are used and how reliably they work, including tool names, usage frequency, timestamps, duration, execution status, timeout settings, success or failure, error categories, sanitized error messages, device and AI client information, and account or pseudonymous identifiers. We use this information for security, reliability, quality improvement and customer support, without retaining private device-execution content.
 
-We use PostHog for product analytics to understand how the Service is used. PostHog collects:
+### Service Interaction and Diagnostic Data
+
+Some Remote Desktop Commander tools interact with our own services rather than performing operations on your connected devices. Examples include Help Center search, support outcome reporting, device management and tool-call reviews. To provide and improve these services, we may retain and analyze relevant diagnostic information, including:
+
+- Help Center search queries, articles accessed, descriptions of support issues and resolutions, and reported outcomes.
+- Tool-call review summaries, reported blocking reasons, sanitized AI client error messages, reviewed tool names and review decisions.
+- Interaction timestamps, case or review identifiers, account identifiers and AI client information used to correlate related events.
+
+We use this information to improve support, security, service reliability, product quality and compatibility with AI clients. We minimize and sanitize diagnostic text before retention to exclude credentials, private file paths, file contents, commands, command arguments, execution results and unnecessary personal information. The protection of private device-execution content applies even if it is included in a service-tool request; in particular, we do not retain the original arguments or results of a reviewed device operation for analytics.
+
+### Product Analytics
+
+We use PostHog and our own analytics pipeline hosted on Google Cloud (BigQuery) to understand how the Service is used. PostHog collects the following information; our own pipeline also processes usage metadata and service diagnostics described above:
 
 **Automatically captured:**
 - Page views and navigation patterns
@@ -179,6 +189,7 @@ We use the following third-party services to provide and improve the Service:
 |---------|---------|-------------|----------------|
 | **Supabase** | Database, authentication, real-time communication | All account data, device data, tool execution data | [supabase.com/privacy](https://supabase.com/privacy) |
 | **PostHog** | Product analytics | Usage events, user identifiers, page views | [posthog.com/privacy](https://posthog.com/privacy) |
+| **Google Cloud (BigQuery)** | Hosting and processing our product analytics | Usage and operational metadata, account identifiers and service diagnostics described above | [cloud.google.com/terms/data-processing-addendum](https://cloud.google.com/terms/data-processing-addendum) |
 | **Sentry** | Error monitoring | Error reports, stack traces, user context | [sentry.io/privacy](https://sentry.io/privacy) |
 | **OpenAI** | Advertising measurement and conversion attribution | Conversion events, pseudonymous hashed account identifiers, advertising attribution identifiers, and where enabled and permitted, hashed matching data | [openai.com/policies/privacy-policy](https://openai.com/policies/privacy-policy/) |
 | **Google** | OAuth authentication (optional) | Email, name, profile picture (if you choose Google sign-in) | [policies.google.com/privacy](https://policies.google.com/privacy) |
@@ -236,8 +247,9 @@ We do **not** share your raw email address with third parties for their marketin
 | Account data | Until you delete your account |
 | Session data | 30 days after last activity, or until you sign out |
 | Device data | Until device is revoked or account deleted; offline devices deleted after 24 hours |
-| Tool execution data | Deleted immediately after execution completes |
+| Device execution inputs and outputs | Automatically deleted once no longer needed to execute the request and deliver results |
 | Analytics data (PostHog) | 12 months |
+| First-party analytics and service diagnostics (BigQuery) | Retained only as long as necessary for the stated security, quality and support purposes, then deleted or anonymized |
 | Advertising measurement data | Until account deletion or earlier when no longer needed for attribution, deduplication, or legal compliance |
 | Error data (Sentry) | 90 days |
 
@@ -267,6 +279,7 @@ You can view your account information, connected devices, and active sessions th
 ### Opt-Out of Analytics
 
 - **PostHog**: Enable "Do Not Track" in your browser settings
+- **First-party analytics and service diagnostics**: Contact support@desktopcommander.app to exercise applicable rights, including the right to object to processing based on legitimate interests
 - **Sentry**: Error tracking cannot be disabled individually, but session replay is already disabled
 
 ### Advertising Measurement Choices
@@ -285,6 +298,7 @@ The Service is operated from servers that may be located in the United States an
 
 - Supabase: Data stored in your selected region
 - PostHog: Data stored in EU region (eu.i.posthog.com)
+- Google Cloud (BigQuery): Processing subject to Google Cloud data processing terms and applicable international transfer safeguards
 - Sentry: Standard Contractual Clauses for international transfers
 - OpenAI: Conversion data is handled under OpenAI's Ad Tools terms and data protection commitments, including applicable international transfer safeguards
 
