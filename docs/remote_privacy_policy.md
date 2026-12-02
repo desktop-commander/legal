@@ -61,7 +61,7 @@ We use this information to improve support, security, service reliability, produ
 
 ### Product Analytics
 
-We use PostHog and our own analytics pipeline hosted on Google Cloud (BigQuery) to understand how the Service is used. PostHog collects the following information; our own pipeline also processes usage metadata and service diagnostics described above:
+We use PostHog and our own analytics pipeline hosted on Google Cloud (BigQuery) to understand how the Service is used. We retain analytics over time to compare usage patterns and service quality across periods, identify seasonal and annual trends, and evaluate the impact of product improvements. PostHog collects the following information; our own pipeline also processes usage metadata and service diagnostics described above:
 
 **Automatically captured:**
 - Page views and navigation patterns
@@ -249,7 +249,7 @@ We do **not** share your raw email address with third parties for their marketin
 | Device data | Until device is revoked or account deleted; offline devices deleted after 24 hours |
 | Device execution inputs and outputs | Automatically deleted once no longer needed to execute the request and deliver results |
 | Analytics data (PostHog) | 12 months |
-| First-party analytics and service diagnostics (BigQuery) | Retained only as long as necessary for the stated security, quality and support purposes, then deleted or anonymized |
+| First-party analytics and service diagnostics (BigQuery) | Approximately 12 months, to measure and compare product usage, service quality and changes in usage patterns over time, including annual trends |
 | Advertising measurement data | Until account deletion or earlier when no longer needed for attribution, deduplication, or legal compliance |
 | Error data (Sentry) | 90 days |
 
