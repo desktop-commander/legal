@@ -187,7 +187,7 @@ We use the following third-party services to provide and improve the Service:
 
 | Service | Purpose | Data Shared | Privacy Policy |
 |---------|---------|-------------|----------------|
-| **Supabase** | Database, authentication, real-time communication | All account data, device data, tool execution data | [supabase.com/privacy](https://supabase.com/privacy) |
+| **Supabase** | Database, authentication, real-time communication | Account data, device data, temporarily processed device execution data | [supabase.com/privacy](https://supabase.com/privacy) |
 | **PostHog** | Product analytics | Usage events, user identifiers, page views | [posthog.com/privacy](https://posthog.com/privacy) |
 | **Google Cloud (BigQuery)** | Hosting and processing our product analytics | Usage and operational metadata, account identifiers and service diagnostics described above | [cloud.google.com/terms/data-processing-addendum](https://cloud.google.com/terms/data-processing-addendum) |
 | **Sentry** | Error monitoring | Error reports, stack traces, user context | [sentry.io/privacy](https://sentry.io/privacy) |
@@ -203,9 +203,11 @@ We use your data for the following purposes:
 - Connect and manage your devices
 - Execute remote tools on your behalf
 - Provide real-time status updates
+- Provide Help Center, support and tool-call review features
 
 **Service improvement:**
-- Understand usage patterns to improve the product
+- Understand usage patterns and compare product usage and service quality across periods, including seasonal and annual trends
+- Analyze service interaction and diagnostic data to improve support, tool-call reviews and compatibility with AI clients
 - Identify and fix bugs and errors
 - Measure feature adoption
 - Guide development priorities
@@ -249,7 +251,7 @@ We do **not** share your raw email address with third parties for their marketin
 | Device data | Until device is revoked or account deleted; offline devices deleted after 24 hours |
 | Device execution inputs and outputs | Automatically deleted once no longer needed to execute the request and deliver results |
 | Analytics data (PostHog) | 12 months |
-| First-party analytics and service diagnostics (BigQuery) | Approximately 12 months, to measure and compare product usage, service quality and changes in usage patterns over time, including annual trends |
+| First-party analytics and service diagnostics (BigQuery) | Up to 12 months, to measure and compare product usage, service quality and changes in usage patterns over time, including annual trends |
 | Advertising measurement data | Until account deletion or earlier when no longer needed for attribution, deduplication, or legal compliance |
 | Error data (Sentry) | 90 days |
 
@@ -279,7 +281,7 @@ You can view your account information, connected devices, and active sessions th
 ### Opt-Out of Analytics
 
 - **PostHog**: Enable "Do Not Track" in your browser settings
-- **First-party analytics and service diagnostics**: Contact support@desktopcommander.app to exercise applicable rights, including the right to object to processing based on legitimate interests
+- **First-party analytics and service diagnostics**: You may object to processing based on legitimate interests as provided by applicable law. See **Contact Us** below to exercise this right.
 - **Sentry**: Error tracking cannot be disabled individually, but session replay is already disabled
 
 ### Advertising Measurement Choices
@@ -324,7 +326,7 @@ We aim to respond to privacy inquiries within 30 days.
 If you are located in the European Economic Area, United Kingdom, or Switzerland, we process your personal information under the following legal bases:
 
 - **Performance of a Contract**: To provide the Service, manage your account, and execute remote tools
-- **Legitimate Interests**: To improve and secure the Service, perform analytics, and communicate with you
+- **Legitimate Interests**: To improve and secure the Service, measure product usage and quality over time, analyze service interaction and diagnostic data for reliability and customer support, and communicate with you, where these interests are not overridden by your rights and interests
 - **Consent**: Where required by law, such as for certain types of marketing and advertising measurement
 - **Legal Obligations**: To comply with applicable laws and regulations
 

@@ -78,11 +78,9 @@ When using Remote Desktop Commander, the following additional terms apply:
 
 - (c) **Device execution data.** Inputs and outputs of tools that perform operations on your connected devices, including file contents, file paths, commands, command arguments and execution results, are processed only as necessary to execute your request, synchronize between your systems and deliver the results. Any temporary service-side copies are automatically deleted once no longer needed for those purposes. We do not retain, analyze or use this content for any other purpose, including analytics, product improvement or AI model training.
 
-- (d) **Usage and service diagnostics.** We may collect, retain and analyze operational metadata about tool usage and relevant diagnostic information from interactions with our own services, including server-side support, device management and tool-call review features, for security, reliability, quality improvement and customer support, as described in our Privacy Policy. This does not permit retention or analysis of private device-execution content for these purposes, even when submitted through a service tool.
+- (d) You are responsible for the commands and tools you execute through the Service and any consequences of their execution.
 
-- (e) You are responsible for the commands and tools you execute through the Service and any consequences of their execution.
-
-- (f) We may suspend or terminate access if we detect unauthorized, abusive, or potentially harmful usage patterns.
+- (e) We may suspend or terminate access if we detect unauthorized, abusive, or potentially harmful usage patterns.
 
 
 ---
@@ -170,7 +168,9 @@ Feedback. If you provide feedback or suggestions, you grant Desktop Commander a 
 
 Your Content. You retain all rights you have in your Inputs. As between you and Desktop Commander, we assign to you any rights we may have in Outputs, to the extent permitted by applicable law. You are responsible for ensuring your Inputs and your use of Outputs comply with applicable law and third-party rights.
 
-Usage Data. We may collect usage and diagnostic data to operate, maintain, and improve the Service. We process this data in accordance with our Privacy Policy and applicable law, and we use aggregated or de-identified data where reasonably possible.
+Usage Data. Where applicable to the product or feature you use, we may collect, retain and analyze operational metadata about tool usage and relevant diagnostic information from interactions with our own services, including support, device management and tool-call reviews, for security, reliability, quality improvement and customer support, including comparisons of usage and quality over time. We process this data in accordance with the applicable Privacy Policy, your applicable privacy choices and applicable law, and we use aggregated or de-identified data where reasonably possible.
+
+Device Execution Content. We do not retain or analyze private inputs or outputs of tools that perform operations on your devices for analytics, product improvement or AI model training, even when that content is submitted through a service tool. Where Remote Desktop Commander must temporarily process this content to execute and deliver results, Section 1.7(c) applies. This restriction also applies to the general permissions to use Content in Section 1.2.
 
 
 ---
