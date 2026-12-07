@@ -14,7 +14,7 @@ You retain your rights in the content you submit. You authorize us to process it
 
 Only submit information you have the right to share. Do not submit credentials or sensitive information that is unnecessary for preserving your project context.
 
-Unlike Remote Desktop Commander's transient tool execution data, Context Commander intentionally stores saved projects, tasks and checkpoints for later retrieval. You can delete your saved context through the Service or request deletion or export by contacting support@desktopcommander.app.
+Unlike Remote Desktop Commander's transient tool execution data, Context Commander intentionally stores saved projects, tasks and checkpoints for later retrieval. You can delete your saved context through the Service or your Desktop Commander dashboard, download it from the dashboard, or request deletion or export by contacting support@desktopcommander.app.
 
 ## 3. Connected AI applications and accuracy
 
