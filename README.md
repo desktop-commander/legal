@@ -80,3 +80,15 @@ All configuration (routes and menu items) is located at the top of the `/docs/sc
 ### Task: Change the Styling
 -   **Layout:** Modify the Tailwind CSS classes directly in the `<body>` of `/docs/index.html` and `/docs/404.html`.
 -   **Rendered Markdown:** The styles for the rendered content are located in `/docs/style.css`. Modify this file to change the appearance.
+
+## Proposed legal release review
+
+The standalone `/review/` page displays full baseline and proposed documents, plus an automatic block-level comparison. It is not linked from the effective legal navigation. Draft snapshots are public once deployed; `noindex` is not access control. The baseline and both proposal commits are pinned in `docs/review/release.json`. Current Terms baseline is the November 9, 2026 version, not the archived August Terms.
+
+To regenerate the combined advertising and service diagnostics preview:
+
+```sh
+python3 scripts/build-review.py --base <baseline-commit> --ads <ads-commit> --diagnostics <diagnostics-commit>
+```
+
+The generator fails on unresolved merge conflicts; only the Remote privacy date header is normalized to draft placeholders. It validates that the comparison reconstructs both versions. Review the generated snapshot in a PR before deployment. For local preview, run `python3 -m http.server 8765 --directory docs` and visit `http://localhost:8765/review/#/terms/compare`. Other document IDs are `remote-privacy`, `website-privacy`, `cookies`; views are `current`, `proposed`, `compare` (optionally `/changes`). Do not treat the review snapshot as effective legal text. Publish effective documents separately after approval and notice; remove or refresh the review snapshot when obsolete.
