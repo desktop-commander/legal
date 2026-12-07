@@ -8,7 +8,7 @@ a { color: #245da4; }
 aside { position: sticky; top: 20px; }
 aside h2 { font-size: 1.1rem; margin-bottom: 0; }
 aside p { color: #526174; margin-top: 6px; }
-nav a { display: block; padding: 10px 12px; border-radius: 6px; text-decoration: none; margin-bottom: 4px; }
+nav a { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 10px 12px; border-radius: 6px; text-decoration: none; margin-bottom: 4px; }
 nav a[aria-current] { background: #e3eaf5; color: #1c467b; font-weight: 650; }
 .notice { border: 1px solid #e6ca82; background: #fff8e4; padding: 14px 18px; border-radius: 8px; color: #60491c; }
 .notice p { margin: 5px 0; }
@@ -34,3 +34,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .diff.removed .diff-label { color: #9b2828; }
 #sources a { display: block; font-size: .82rem; padding: 4px 0; }
 @media (max-width: 760px) { .layout { grid-template-columns: 1fr; gap: 16px; padding: 0 14px; margin-top: 16px; } aside { position: static; } #content { padding: 20px; } .top { padding: 14px; } .workspace > h1 { font-size: 1.45rem; } }
+
+.nav-title { min-width: 0; overflow-wrap: anywhere; }
+.nav-counts { display: inline-flex; gap: 5px; flex-shrink: 0; align-items: center; padding-top: 3px; font-size: .75rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.nav-count.added { color: #176332; }
+.nav-count.removed { color: #9b2828; }

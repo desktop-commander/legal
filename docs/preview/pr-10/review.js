@@ -14,7 +14,23 @@ function render() {
     document.title = `${doc.title} — Draft review`;
     $('documents').replaceChildren(...release.documents.map(d => {
         const a = document.createElement('a');
-        a.textContent = d.title;
+        const title = document.createElement('span');
+        title.className = 'nav-title';
+        title.textContent = d.title;
+        const added = d.changes.filter(c => c.kind === 'added').length;
+        const removed = d.changes.filter(c => c.kind === 'removed').length;
+        const counts = document.createElement('span');
+        counts.className = 'nav-counts';
+        counts.setAttribute('aria-label', `${added} added and ${removed} removed comparison blocks`);
+        counts.title = 'Number of highlighted comparison blocks (not lines or words)';
+        for (const [kind, value, sign] of [['added', added, '+'], ['removed', removed, '−']]) {
+            const count = document.createElement('span');
+            count.className = `nav-count ${kind}`;
+            count.textContent = `${sign}${value}`;
+            count.setAttribute('aria-hidden', 'true');
+            counts.append(count);
+        }
+        a.append(title, counts);
         a.href = url(d.id, mode, only);
         if (d.id === doc.id) a.setAttribute('aria-current', 'page');
         return a;
