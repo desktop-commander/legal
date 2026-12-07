@@ -1,6 +1,6 @@
 # Privacy Policy for Context Commander
 
-**Effective: Upon publication**
+**Effective: December 7, 2026**
 
 ## Introduction
 
@@ -57,7 +57,7 @@ Your AI application's own processing, conversation history, and retention practi
 
 ### Product Analytics
 
-We use our own analytics pipeline hosted on Google Cloud (BigQuery) to understand how the Service is discovered and used, and PostHog for limited account lifecycle analytics. We collect:
+We use our own analytics pipeline hosted on Google Cloud (BigQuery) to understand how the Service is discovered and used, and PostHog for account lifecycle analytics. Where additional product analytics are enabled, product usage and explicit page interaction events may also be sent to PostHog, subject to the same exclusion of saved context described below. We collect:
 
 - **Connection events:** When an AI application connects to Context Commander, whether this is your first connection, whether the account was created through Context Commander, and which other Desktop Commander products the account uses.
 - **Tool usage:** Which tool was called (for example, saving a checkpoint or resuming a project), whether it succeeded, the AI application that called it, and how long it took.
@@ -89,13 +89,13 @@ We do not request access to Gmail, Google Drive, Google Calendar, or other Googl
 
 ### How We Use Google Data
 
-We use your Google user data solely for account creation and authentication, displaying your profile where applicable, and service-related account communication.
+We use basic Google sign-in information for account creation and authentication, displaying your profile where applicable, service-related account communication, and account lifecycle measurement as described under Product Analytics. If you separately opt in to receive marketing emails from Desktop Commander, we use your account email address and consent to send those communications. You can withdraw that consent at any time.
 
-We do not use Google user data for serving advertisements, advertising conversion matching, marketing to third parties, training AI models, or purposes unrelated to providing the Service.
+We do not use Google user data for serving advertisements, advertising conversion matching, marketing to third parties for their own purposes, training AI models, or purposes not described in this policy.
 
 ### Google Data Sharing, Storage and Protection
 
-Google user data is shared with providers only as necessary to deliver account authentication, database storage and error monitoring, including Supabase and, where applicable, Sentry. We do not sell, rent or share your Google user data with advertisers, data brokers or other third parties for their own purposes.
+We use Supabase for authentication and storage, and may use Sentry for error monitoring. As described under Product Analytics, account sign-up information, including the account email address and sign-up method, is shared with PostHog for account lifecycle measurement. If you separately opt in to marketing emails, HubSpot receives your email address and consent to deliver Desktop Commander communications on our behalf. We do not sell, rent or share your Google user data with advertisers, data brokers or other third parties for their own purposes.
 
 Google user data is protected by encryption in transit and at rest and restricted to authorized personnel. It is stored with our authentication and database provider in the configured region.
 
@@ -116,10 +116,11 @@ We use service providers to operate the Service. The following describes their i
 | **Supabase** | Authentication and PostgreSQL storage | Account information, authentication data, saved project context | [supabase.com/privacy](https://supabase.com/privacy) |
 | **Google Cloud** | Application hosting and infrastructure logging | Requests processed by the hosted Service and operational metadata | [cloud.google.com/terms/cloud-privacy-notice](https://cloud.google.com/terms/cloud-privacy-notice) |
 | **Google Cloud (BigQuery)** | Hosting and processing our product analytics | Usage and connection events, account identifiers and service diagnostics described above, not saved context contents | [cloud.google.com/terms/data-processing-addendum](https://cloud.google.com/terms/data-processing-addendum) |
-| **PostHog** | Account lifecycle analytics | Sign-up events, email address, account identifiers, not saved context contents | [posthog.com/privacy](https://posthog.com/privacy) |
+| **PostHog** | Account lifecycle and, where enabled, product analytics | Sign-up events, email address, account identifiers and product interaction events where enabled, not saved context contents | [posthog.com/privacy](https://posthog.com/privacy) |
 | **HubSpot** | Marketing emails, only if you opt in | Email address and marketing consent | [legal.hubspot.com/privacy-policy](https://legal.hubspot.com/privacy-policy) |
 | **Sentry** | Error monitoring, where enabled | Error reports, stack traces and diagnostic metadata | [sentry.io/privacy](https://sentry.io/privacy) |
 | **Google** | Optional Google sign-in | Basic profile and authentication information | [policies.google.com/privacy](https://policies.google.com/privacy) |
+| **OpenAI** | Advertising measurement for eligible marketing-consented registrations | Conversion event and timestamp, OpenAI advertising attribution identifier and hashed internal account identifier; no saved context or email matching in the current configuration | [openai.com/policies/privacy-policy](https://openai.com/policies/privacy-policy/) |
 
 An AI application you authorize, such as ChatGPT or another compatible MCP client, receives the context returned by its requests. Its independent processing is described in its own privacy policy (for example, [OpenAI's Privacy Policy](https://openai.com/policies/privacy-policy/)).
 
@@ -144,7 +145,7 @@ We may also disclose information as required by law or with your consent.
 
 Marketing emails are opt-in only. You may withdraw consent at any time through the unsubscribe link or by contacting support@desktopcommander.app. This does not affect necessary service-related communications.
 
-Context Commander project content is not used for advertising or advertising conversion matching. Context Commander uses the same sign-up pages as our other products: if you arrived through an advertisement and consented to marketing cookies, your account registration may be reported as a conversion as described in the advertising measurement sections of our [Remote Desktop Commander Privacy Policy](https://legal.desktopcommander.app/#/remote_privacy_policy). Website-wide cookies are described in our Website Privacy Policy and Cookie Policy. We do not use Google OAuth profile data for advertising conversion matching.
+Context Commander project content is not used for advertising or advertising conversion matching. Context Commander uses the same sign-up pages as our other products: if you arrived through an OpenAI advertisement and consented to marketing cookies, your account registration may be reported as an OpenAI Ads conversion using the advertising attribution identifier and pseudonymous account-based event identifier described in the Advertising Measurement (OpenAI Ads) section of our [Remote Desktop Commander Privacy Policy](https://legal.desktopcommander.app/#/remote_privacy_policy). Email matching is disabled in our current configuration. Website-wide cookies are described in our Website Privacy Policy and Cookie Policy. We do not use Google OAuth profile data for advertising conversion matching. You may manage marketing cookies through Cookie Settings or contact us to exercise applicable withdrawal, objection and opt-out rights.
 
 ## Data Retention
 
@@ -154,12 +155,13 @@ Context Commander project content is not used for advertising or advertising con
 | Session data | 30 days after last activity, or until you sign out |
 | Authorizations of AI applications | As necessary to maintain and secure your authorized connections |
 | Saved projects, tasks and checkpoints | Until you delete them, close your account, or the Service is discontinued, subject to the exceptions below |
-| First-party analytics and service diagnostics (BigQuery) | Up to 12 months |
-| Product analytics (PostHog) | Up to 12 months |
-| Error data (Sentry) | Up to 90 days |
+| First-party analytics and service diagnostics (BigQuery) | For as long as needed to measure adoption and historical usage trends, investigate service reliability and security issues, and meet legal obligations. The underlying event tables do not currently have a fixed automatic expiration. |
+| Product analytics (PostHog) | For as long as needed for account lifecycle measurement, adoption analysis and applicable legal obligations |
+| Error data (Sentry) | For as long as needed to investigate and resolve errors, protect service reliability and meet applicable legal obligations |
+| Advertising measurement records | Until account deletion or earlier when no longer needed for attribution, deduplication or legal compliance |
 | Backups and infrastructure logs | As necessary for recovery, security and legal compliance, according to our applicable retention schedules |
 
-Deleting a project removes its associated tasks and checkpoints from the active database. Deleted data may remain in restricted backups until they expire under the applicable backup retention schedule. Where legally required, certain information may be retained for longer.
+Shared account records remain subject to applicable retention commitments in our other product privacy policies. Deleting a project removes its associated tasks and checkpoints from the active database. Deleted data may remain in restricted backups until they expire under the applicable backup retention schedule. Where legally required, certain information may be retained for longer.
 
 If we discontinue Context Commander, we will provide reasonable notice and a way to request export of your saved context where practicable, then remove the saved context when it is no longer necessary to operate the Service or meet legal obligations.
 

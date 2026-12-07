@@ -1,8 +1,8 @@
 # Context Commander — Additional Terms of Service
 
-**Effective: Upon publication**
+**Effective: December 7, 2026**
 
-Context Commander is a hosted project-memory MCP service operated by Desktop Commander SIA ("Desktop Commander," "we," or "us"). These additional terms apply when you use Context Commander together with our [Terms of Service, effective November 9, 2026](https://legal.desktopcommander.app/#/terms_of_service_2026_11_09). In the event of a conflict, these additional terms govern Context Commander only. Please also read the [Context Commander Privacy Policy](https://legal.desktopcommander.app/#/context_privacy_policy).
+Context Commander is a hosted project-memory MCP service operated by Desktop Commander SIA ("Desktop Commander," "we," or "us"). These additional terms apply when you use Context Commander together with our [Terms of Service, effective November 9, 2026](https://legal.desktopcommander.app/#/terms_of_service_2026_11_09). In the event of a conflict, these additional terms govern Context Commander only. Please also read the [Context Commander Privacy Policy](https://legal.desktopcommander.app/context_privacy_policy.html).
 
 ## 1. Service and eligibility
 
