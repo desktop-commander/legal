@@ -1,6 +1,8 @@
 # Privacy Policy for Remote Desktop Commander
 
-**Last updated: December 1, 2026**
+**Last updated: December 9, 2026**
+
+**Effective: December 9, 2026 for new users and December 23, 2026 for existing users**
 
 ## Introduction
 
