@@ -1,8 +1,8 @@
 # Privacy Policy for Desktop Commander
 
-**Last updated: [to be confirmed]**
+**Last updated: December 9, 2026**
 
-**Effective: [to be confirmed following advance notice]**
+**Effective: December 9, 2026 for new users and December 23, 2026 for existing users**
 
 ## Introduction
 
@@ -77,7 +77,7 @@ Tools run locally on your device. Telemetry does not include the inputs or outpu
 
 ### IP Addresses
 
-Our telemetry service receives IP addresses as part of standard HTTPS requests. [To be confirmed: whether the telemetry service stores IP addresses, and if so, for how long.]
+Our telemetry service receives IP addresses as part of standard HTTPS requests, but does not store them. Telemetry data stored in BigQuery does not include IP addresses.
 
 ### Children
 
@@ -114,7 +114,7 @@ Desktop Commander processes telemetry data on servers located in various jurisdi
 
 ## Data Retention
 
-Telemetry data is retained for up to [to be confirmed: retention period in BigQuery], after which it is automatically deleted. When data is no longer needed, we follow procedures to delete or anonymize it in compliance with applicable laws.
+Telemetry data is retained for up to 12 months, after which it is automatically deleted. When data is no longer needed, we follow procedures to delete or anonymize it in compliance with applicable laws.
 
 ## Security
 
