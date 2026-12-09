@@ -281,7 +281,7 @@ You can view your account information, connected devices, and active sessions th
 ### Opt-Out of Analytics
 
 - **PostHog**: Enable "Do Not Track" in your browser settings
-- **First-party analytics and service diagnostics**: This processing is based on our legitimate interests, and you may object to it as provided by applicable law. See **Contact Us** below to exercise this right. When you object, we will stop the processing unless we have compelling legitimate grounds to continue, such as keeping the Service secure. Remote Desktop Commander requires an account and cannot be used anonymously, so if you do not want this data processed at all, you can delete your account, which stops any further collection of this data.
+- **First-party analytics and service diagnostics**: Remote Desktop Commander requires an account and cannot be used anonymously, so this data is linked to your account. This processing is based on our legitimate interests, and you may object to it as provided by applicable law. See **Contact Us** below to exercise this right. When you object, we will stop the processing unless we have compelling legitimate grounds to continue, such as keeping the Service secure.
 - **Sentry**: Error tracking cannot be disabled individually, but session replay is already disabled
 
 ### Advertising Measurement Choices
