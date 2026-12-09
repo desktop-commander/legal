@@ -61,7 +61,7 @@ We use this information to improve support, security, service reliability, produ
 
 ### Product Analytics
 
-We use PostHog and our own analytics pipeline hosted on Google Cloud (BigQuery) to understand how the Service is used. We retain analytics over time to compare usage patterns and service quality across periods, identify seasonal and annual trends, and evaluate the impact of product improvements. PostHog collects the following information; our own pipeline also processes usage metadata and service diagnostics described above:
+We use PostHog and our own analytics pipeline hosted on Google Cloud (BigQuery) to understand how the Service is used. We retain analytics over time to compare usage patterns and service quality across periods, identify trends, and evaluate the impact of product improvements. PostHog collects the following information; our own pipeline also processes usage metadata and service diagnostics described above:
 
 **Automatically captured:**
 - Page views and navigation patterns
@@ -206,7 +206,7 @@ We use your data for the following purposes:
 - Provide Help Center, support and tool-call review features
 
 **Service improvement:**
-- Understand usage patterns and compare product usage and service quality across periods, including seasonal and annual trends
+- Understand usage patterns, compare product usage and service quality across periods, and identify trends
 - Analyze service interaction and diagnostic data to improve support, tool-call reviews and compatibility with AI clients
 - Identify and fix bugs and errors
 - Measure feature adoption
@@ -251,7 +251,7 @@ We do **not** share your raw email address with third parties for their marketin
 | Device data | Until device is revoked or account deleted; offline devices deleted after 24 hours |
 | Device execution inputs and outputs | Automatically deleted once no longer needed to execute the request and deliver results |
 | Analytics data (PostHog) | 12 months |
-| First-party analytics and service diagnostics (BigQuery) | Up to 12 months, to measure and compare product usage, service quality and changes in usage patterns over time, including annual trends |
+| First-party analytics and service diagnostics (BigQuery) | Up to 12 months, to measure and compare product usage, service quality and usage trends over time |
 | Advertising measurement data | Until account deletion or earlier when no longer needed for attribution, deduplication, or legal compliance |
 | Error data (Sentry) | 90 days |
 
@@ -281,7 +281,7 @@ You can view your account information, connected devices, and active sessions th
 ### Opt-Out of Analytics
 
 - **PostHog**: Enable "Do Not Track" in your browser settings
-- **First-party analytics and service diagnostics**: You may object to processing based on legitimate interests as provided by applicable law. See **Contact Us** below to exercise this right.
+- **First-party analytics and service diagnostics**: This processing is based on our legitimate interests, and you may object to it as provided by applicable law. See **Contact Us** below to exercise this right. When you object, we will stop the processing unless we have compelling legitimate grounds to continue, such as keeping the Service secure. Remote Desktop Commander requires an account and cannot be used anonymously, so if you do not want this data processed at all, you can delete your account, which stops any further collection of this data.
 - **Sentry**: Error tracking cannot be disabled individually, but session replay is already disabled
 
 ### Advertising Measurement Choices
@@ -298,7 +298,7 @@ Contact us at support@desktopcommander.app to request an export of your data.
 
 The Service is operated from servers that may be located in the United States and European Union. When you use the Service from other regions, your data may be transferred internationally. We ensure appropriate safeguards are in place for such transfers, including:
 
-- Supabase: Data stored in your selected region
+- Supabase: Data stored in the EU
 - PostHog: Data stored in EU region (eu.i.posthog.com)
 - Google Cloud (BigQuery): Processing subject to Google Cloud data processing terms and applicable international transfer safeguards
 - Sentry: Standard Contractual Clauses for international transfers
