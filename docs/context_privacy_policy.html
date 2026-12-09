@@ -1,0 +1,250 @@
+<!doctype html>
+<!-- Generated from context_privacy_policy.md; keep this static review/submission page synchronized with the Markdown source. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Policy for Context Commander</title><style>body{margin:0;background:#f4f6f9;color:#202936;font:16px/1.65 system-ui,-apple-system,sans-serif}main{max-width:860px;margin:32px auto;padding:32px;background:#fff;border:1px solid #dfe4eb;border-radius:12px;box-sizing:border-box}h1{font-size:2rem;line-height:1.2}h2{font-size:1.4rem;margin-top:2rem}h3{font-size:1.1rem}a{color:#174f9d;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{border:1px solid #dfe4eb;padding:10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#f4f6f9}li{margin:.25rem 0}@media(max-width:600px){main{margin:0;padding:16px;border:0;border-radius:0}table{display:block;overflow-x:auto}}</style></head><body><main><h1>Privacy Policy for Context Commander</h1>
+<p><strong>Effective: December 7, 2026</strong></p>
+<h2>Introduction</h2>
+<p>Desktop Commander SIA (&quot;Desktop Commander,&quot; &quot;we,&quot; or &quot;us&quot;) is committed to respecting your privacy and keeping secure any information collected through our services. This Privacy Policy explains how we collect, use, and protect your data when you use Context Commander (&quot;the Service&quot;).</p>
+<p>Context Commander is a hosted Model Context Protocol (MCP) service that helps you save and resume ongoing projects across conversations and compatible AI applications. It stores project context rather than executing commands or accessing your connected devices. This policy applies to the Context Commander MCP endpoint, its account and onboarding pages, and the related service operations.</p>
+<p>You may use your Desktop Commander account to access the Service. Other Desktop Commander products are covered by their respective privacy policies. Our <a href="https://legal.desktopcommander.app/#/website_privacy_policy">Website Privacy Policy</a> and <a href="https://legal.desktopcommander.app/#/cookie_policy">Cookie Policy</a> also apply when you visit our website.</p>
+<h2>Data Collection</h2>
+<h3>Account Information</h3>
+<p>When you create or use a Desktop Commander account, we collect:</p>
+<ul>
+<li><strong>Email address:</strong> Required for account creation, authentication and service-related communication.</li>
+<li><strong>Name and profile picture:</strong> If you choose to sign in with Google.</li>
+<li><strong>Password:</strong> If you use email/password authentication, your password is handled by our authentication provider and stored as a secure hash.</li>
+<li><strong>Account identifier:</strong> Used to associate saved projects with your account and distinguish your data from other users' data.</li>
+<li><strong>Products used:</strong> Which Desktop Commander product your account was created through, and which products you have connected (worked out from your sign-ins and paired devices). We use this to show you the right dashboard and to measure whether Context Commander reaches new users.</li>
+</ul>
+<h3>Authentication and Session Data</h3>
+<p>We process data necessary to authenticate you, authorize connected applications, and maintain secure sessions:</p>
+<ul>
+<li>Session identifiers and OAuth authorization information.</li>
+<li>Access and refresh tokens used for authentication and authorization.</li>
+<li>IP address, browser or client information, and authentication timestamps.</li>
+</ul>
+<p>Context Commander uses authentication and authorization to associate MCP requests with your account. Each authorization records which service it was granted for, and an authorization granted for Context Commander cannot be used to reach your computer or other Desktop Commander services.</p>
+<h3>Saved Project and Context Data</h3>
+<p>When you or a connected AI application use the Service to save or update your work, we may store:</p>
+<ul>
+<li><strong>Projects:</strong> Names, goals, status, and timestamps.</li>
+<li><strong>Tasks:</strong> Titles, status, notes and their associated projects.</li>
+<li><strong>Checkpoints:</strong> Summaries, completed work, decisions, blockers, next steps, source AI application where known, and timestamps.</li>
+<li><strong>Search index:</strong> Searchable text derived from the above, so your AI application can find a project by keywords. It is stored with, and deleted together with, the data it comes from.</li>
+</ul>
+<p>Requests to the MCP tools are processed to find, save, update, resume or delete this context; only the fields above are stored. Our operational records of a tool call contain the tool name, its outcome, the AI application and timing, not the project content.</p>
+<p>Saved context can include personal or confidential information if you or your AI application choose to submit it. Please avoid submitting passwords, API keys, sensitive personal data, or other information you do not need to preserve.</p>
+<p><strong>Important:</strong> Unlike Remote Desktop Commander, Context Commander deliberately retains saved projects, tasks and checkpoints so they can be retrieved in future conversations. It does not automatically import your complete chat history, read your files, or monitor your devices. The Service processes information that you or an authorized AI application send to it. A saved checkpoint records reported progress; it is not independently verified execution evidence.</p>
+<p>We do not sell your saved context, use it to train AI models, or send its contents to advertising or product analytics services.</p>
+<h3>Connected AI Applications</h3>
+<p>When you connect Context Commander to an AI application, that application may submit information to the Service and receive saved project context in response to authorized requests. For example, it may retrieve a project's latest checkpoint to help you continue work in a new conversation.</p>
+<p>Your AI application's own processing, conversation history, and retention practices are governed by its terms and privacy policy. Deleting data from Context Commander does not delete copies already held by an AI application. You can disconnect the integration in your AI application's settings.</p>
+<h3>Product Analytics</h3>
+<p>We use our own analytics pipeline hosted on Google Cloud (BigQuery) to understand how the Service is discovered and used, and PostHog for account lifecycle analytics. Where additional product analytics are enabled, product usage and explicit page interaction events may also be sent to PostHog, subject to the same exclusion of saved context described below. We collect:</p>
+<ul>
+<li><strong>Connection events:</strong> When an AI application connects to Context Commander, whether this is your first connection, whether the account was created through Context Commander, and which other Desktop Commander products the account uses.</li>
+<li><strong>Tool usage:</strong> Which tool was called (for example, saving a checkpoint or resuming a project), whether it succeeded, the AI application that called it, and how long it took.</li>
+<li><strong>Deletion events:</strong> When you delete all of your Context Commander data, and how many projects were deleted.</li>
+<li><strong>Account lifecycle events:</strong> Account sign-up, including your email address and the sign-up method, which also reach PostHog.</li>
+<li><strong>Account and pseudonymous identifiers and timestamps</strong> used to relate these events to each other.</li>
+</ul>
+<p>We use these events to measure adoption, activation, repeat usage, and whether the Service reaches new audiences. We do not include project names, task notes, checkpoint text, prompts, credentials, or tool arguments and results in analytics events.</p>
+<p>PostHog data is stored in PostHog's EU region, and session recording is disabled. Website statistics and marketing cookies are subject to the choices described in our Website Privacy Policy and Cookie Policy.</p>
+<h3>Error Tracking and Operational Logs</h3>
+<p>We use operational logs and may use Sentry to monitor and fix service errors. Diagnostic data may include error messages, stack traces, request metadata, client information, timestamps, pseudonymous account identifiers, and performance measurements. Error messages can occasionally contain information from a request; we seek to minimize and redact sensitive diagnostic information. Saved project content is not intentionally recorded as a diagnostic payload. Access to diagnostic data is restricted to authorized personnel.</p>
+<h2>Google User Data</h2>
+<p>If you sign in using your Google account, the following applies to your Google user data:</p>
+<h3>Data Accessed</h3>
+<p>We request only the basic authentication scopes:</p>
+<ul>
+<li><strong>email:</strong> Your Google account email address.</li>
+<li><strong>profile:</strong> Your name and profile picture.</li>
+<li><strong>openid:</strong> Basic authentication identifier.</li>
+</ul>
+<p>We do not request access to Gmail, Google Drive, Google Calendar, or other Google services beyond basic profile information.</p>
+<h3>How We Use Google Data</h3>
+<p>We use basic Google sign-in information for account creation and authentication, displaying your profile where applicable, service-related account communication, and account lifecycle measurement as described under Product Analytics. If you separately opt in to receive marketing emails from Desktop Commander, we use your account email address and consent to send those communications. You can withdraw that consent at any time.</p>
+<p>We do not use Google user data for serving advertisements, advertising conversion matching, marketing to third parties for their own purposes, training AI models, or purposes not described in this policy.</p>
+<h3>Google Data Sharing, Storage and Protection</h3>
+<p>We use Supabase for authentication and storage, and may use Sentry for error monitoring. As described under Product Analytics, account sign-up information, including the account email address and sign-up method, is shared with PostHog for account lifecycle measurement. If you separately opt in to marketing emails, HubSpot receives your email address and consent to deliver Desktop Commander communications on our behalf. We do not sell, rent or share your Google user data with advertisers, data brokers or other third parties for their own purposes.</p>
+<p>Google user data is protected by encryption in transit and at rest and restricted to authorized personnel. It is stored with our authentication and database provider in the configured region.</p>
+<h3>Google Data Retention and Deletion</h3>
+<ul>
+<li>Google account information is retained while your Desktop Commander account remains active.</li>
+<li>You may request deletion of your account and associated data by contacting support@desktopcommander.app. We aim to complete deletion within 30 days, except where retention is required by law.</li>
+<li>You may revoke Desktop Commander's access through your <a href="https://myaccount.google.com/permissions">Google Account Security Settings</a>.</li>
+</ul>
+<p>Notwithstanding anything else in this policy, we will not allow humans to read Google user data unless necessary for security purposes, legal compliance, or internal operations as permitted by applicable Google policies.</p>
+<h2>Third-Party Services</h2>
+<p>We use service providers to operate the Service. The following describes their intended roles; website-specific services and cookies are described separately in our Website Privacy Policy.</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Purpose</th>
+<th>Data Shared</th>
+<th>Privacy Policy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Supabase</strong></td>
+<td>Authentication and PostgreSQL storage</td>
+<td>Account information, authentication data, saved project context</td>
+<td><a href="https://supabase.com/privacy">supabase.com/privacy</a></td>
+</tr>
+<tr>
+<td><strong>Google Cloud</strong></td>
+<td>Application hosting and infrastructure logging</td>
+<td>Requests processed by the hosted Service and operational metadata</td>
+<td><a href="https://cloud.google.com/terms/cloud-privacy-notice">cloud.google.com/terms/cloud-privacy-notice</a></td>
+</tr>
+<tr>
+<td><strong>Google Cloud (BigQuery)</strong></td>
+<td>Hosting and processing our product analytics</td>
+<td>Usage and connection events, account identifiers and service diagnostics described above, not saved context contents</td>
+<td><a href="https://cloud.google.com/terms/data-processing-addendum">cloud.google.com/terms/data-processing-addendum</a></td>
+</tr>
+<tr>
+<td><strong>PostHog</strong></td>
+<td>Account lifecycle and, where enabled, product analytics</td>
+<td>Sign-up events, email address, account identifiers and product interaction events where enabled, not saved context contents</td>
+<td><a href="https://posthog.com/privacy">posthog.com/privacy</a></td>
+</tr>
+<tr>
+<td><strong>HubSpot</strong></td>
+<td>Marketing emails, only if you opt in</td>
+<td>Email address and marketing consent</td>
+<td><a href="https://legal.hubspot.com/privacy-policy">legal.hubspot.com/privacy-policy</a></td>
+</tr>
+<tr>
+<td><strong>Sentry</strong></td>
+<td>Error monitoring, where enabled</td>
+<td>Error reports, stack traces and diagnostic metadata</td>
+<td><a href="https://sentry.io/privacy">sentry.io/privacy</a></td>
+</tr>
+<tr>
+<td><strong>Google</strong></td>
+<td>Optional Google sign-in</td>
+<td>Basic profile and authentication information</td>
+<td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td>
+</tr>
+<tr>
+<td><strong>OpenAI</strong></td>
+<td>Advertising measurement for eligible marketing-consented registrations</td>
+<td>Conversion event and timestamp, OpenAI advertising attribution identifier and hashed internal account identifier; no saved context or email matching in the current configuration</td>
+<td><a href="https://openai.com/policies/privacy-policy/">openai.com/policies/privacy-policy</a></td>
+</tr>
+</tbody>
+</table>
+<p>An AI application you authorize, such as ChatGPT or another compatible MCP client, receives the context returned by its requests. Its independent processing is described in its own privacy policy (for example, <a href="https://openai.com/policies/privacy-policy/">OpenAI's Privacy Policy</a>).</p>
+<p>We may also disclose information as required by law or with your consent.</p>
+<h2>How We Use Your Data</h2>
+<p><strong>Service delivery:</strong></p>
+<ul>
+<li>Authenticate your account and authorize connected applications.</li>
+<li>Save, search, retrieve, update and delete your project context.</li>
+<li>Return relevant saved context to applications you authorize.</li>
+</ul>
+<p><strong>Service improvement and security:</strong></p>
+<ul>
+<li>Understand usage patterns, investigate errors, and measure adoption.</li>
+<li>Protect against abuse and unauthorized access.</li>
+<li>Maintain and improve reliability.</li>
+</ul>
+<p><strong>Communication:</strong></p>
+<ul>
+<li>Respond to support requests and send necessary service-related notices.</li>
+</ul>
+<h2>Marketing Communications and Advertising</h2>
+<p>Marketing emails are opt-in only. You may withdraw consent at any time through the unsubscribe link or by contacting support@desktopcommander.app. This does not affect necessary service-related communications.</p>
+<p>Context Commander project content is not used for advertising or advertising conversion matching. Context Commander uses the same sign-up pages as our other products: if you arrived through an OpenAI advertisement and consented to marketing cookies, your account registration may be reported as an OpenAI Ads conversion using the advertising attribution identifier and pseudonymous account-based event identifier described in the Advertising Measurement (OpenAI Ads) section of our <a href="https://legal.desktopcommander.app/#/remote_privacy_policy">Remote Desktop Commander Privacy Policy</a>. Email matching is disabled in our current configuration. Website-wide cookies are described in our Website Privacy Policy and Cookie Policy. We do not use Google OAuth profile data for advertising conversion matching. You may manage marketing cookies through Cookie Settings or contact us to exercise applicable withdrawal, objection and opt-out rights.</p>
+<h2>Data Retention</h2>
+<table>
+<thead>
+<tr>
+<th>Data Type</th>
+<th>Retention Period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Account data</td>
+<td>While your Desktop Commander account remains active, subject to deletion requests and legal requirements</td>
+</tr>
+<tr>
+<td>Session data</td>
+<td>30 days after last activity, or until you sign out</td>
+</tr>
+<tr>
+<td>Authorizations of AI applications</td>
+<td>As necessary to maintain and secure your authorized connections</td>
+</tr>
+<tr>
+<td>Saved projects, tasks and checkpoints</td>
+<td>Until you delete them, close your account, or the Service is discontinued, subject to the exceptions below</td>
+</tr>
+<tr>
+<td>First-party analytics and service diagnostics (BigQuery)</td>
+<td>For as long as needed to measure adoption and historical usage trends, investigate service reliability and security issues, and meet legal obligations. The underlying event tables do not currently have a fixed automatic expiration.</td>
+</tr>
+<tr>
+<td>Product analytics (PostHog)</td>
+<td>For as long as needed for account lifecycle measurement, adoption analysis and applicable legal obligations</td>
+</tr>
+<tr>
+<td>Error data (Sentry)</td>
+<td>For as long as needed to investigate and resolve errors, protect service reliability and meet applicable legal obligations</td>
+</tr>
+<tr>
+<td>Advertising measurement records</td>
+<td>Until account deletion or earlier when no longer needed for attribution, deduplication or legal compliance</td>
+</tr>
+<tr>
+<td>Backups and infrastructure logs</td>
+<td>As necessary for recovery, security and legal compliance, according to our applicable retention schedules</td>
+</tr>
+</tbody>
+</table>
+<p>Shared account records remain subject to applicable retention commitments in our other product privacy policies. Deleting a project removes its associated tasks and checkpoints from the active database. Deleted data may remain in restricted backups until they expire under the applicable backup retention schedule. Where legally required, certain information may be retained for longer.</p>
+<p>If we discontinue Context Commander, we will provide reasonable notice and a way to request export of your saved context where practicable, then remove the saved context when it is no longer necessary to operate the Service or meet legal obligations.</p>
+<h2>Data Security</h2>
+<p>We use technical and organizational safeguards appropriate to the Service, including:</p>
+<ul>
+<li>HTTPS/TLS for connections to the Service.</li>
+<li>Account authentication and OAuth authorization, including PKCE where applicable.</li>
+<li>Every request is limited to the signed-in account's saved context, and the saved-context tables are not reachable through our public database interface.</li>
+<li>Restricted access to production data and credentials.</li>
+<li>Password hashing handled by our authentication provider.</li>
+</ul>
+<p>No system is completely secure. Please protect your account credentials and only connect AI applications you trust.</p>
+<h2>Your Rights and Choices</h2>
+<h3>Access, Correct and Export Your Data</h3>
+<p>You can retrieve and update your saved projects and tasks through the Service's MCP tools, see a summary of them in your Desktop Commander dashboard, and download all of your saved context as one file there. To request access, correction, a copy or export of other personal data, contact support@desktopcommander.app.</p>
+<h3>Delete Your Data</h3>
+<ul>
+<li><strong>Delete a project:</strong> Use the Service's project deletion feature to remove that project and its associated tasks and checkpoints.</li>
+<li><strong>Delete all Context Commander data:</strong> Use &quot;Delete all&quot; in your Desktop Commander dashboard, or contact support@desktopcommander.app. This is distinct from deleting your shared Desktop Commander account and does not by itself delete data from other Desktop Commander products.</li>
+<li><strong>Delete your account:</strong> Contact support@desktopcommander.app to request full account deletion, which also deletes your saved context. We aim to complete deletion requests within 30 days, subject to applicable legal obligations.</li>
+<li><strong>Disconnect an AI application:</strong> Remove the integration in that application's settings. Disconnecting does not itself delete saved projects or copies in the AI application's conversation history.</li>
+</ul>
+<h3>Analytics and Other Privacy Choices</h3>
+<p>You may object to first-party analytics based on legitimate interests as provided by applicable law. You can manage website cookies through Cookie Settings and exercise applicable rights to withdraw consent, object to processing, restrict processing, or request portability or deletion by contacting us. Where applicable, we respect browser Do Not Track settings for website analytics. Diagnostic processing necessary for service security and reliability may continue where permitted by law.</p>
+<h2>Data Transfers</h2>
+<p>The Service uses cloud infrastructure and service providers that may process data in the European Union and other jurisdictions. Where required, we use appropriate safeguards for international transfers, including applicable adequacy decisions and Standard Contractual Clauses. PostHog data is stored in its EU region. First-party analytics on Google Cloud (BigQuery) are subject to Google Cloud data processing terms and applicable international transfer safeguards.</p>
+<h2>Children</h2>
+<p>The Service is not intended for anyone under 18 years of age or the age of majority in their jurisdiction, whichever is higher. We do not knowingly collect personal information from children. If we learn that we have collected personal data from a child, we will take steps to delete it.</p>
+<h2>Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. For material changes, we will provide reasonable advance notice, such as a notice in the Service or by email, and indicate when the change takes effect.</p>
+<h2>Contact Us</h2>
+<p>Desktop Commander SIA is responsible for personal data processed through Context Commander. For privacy questions, support, or requests to exercise your rights, contact <strong>support@desktopcommander.app</strong>. We aim to respond to privacy inquiries within 30 days.</p>
+<h2>Legal Bases for Processing (EEA, UK, and Switzerland)</h2>
+<p>If you are located in the European Economic Area, United Kingdom or Switzerland, we process personal information under the following legal bases:</p>
+<ul>
+<li><strong>Performance of a contract:</strong> Providing the Service, managing your account, and saving and retrieving context you request.</li>
+<li><strong>Legitimate interests:</strong> Securing and improving the Service, diagnosing errors, and measuring usage where permitted by law.</li>
+<li><strong>Consent:</strong> Where required for optional analytics, marketing or other processing.</li>
+<li><strong>Legal obligations:</strong> Complying with applicable laws and regulations.</li>
+</ul>
+<p>You have the right to lodge a complaint with your local data protection authority if you believe we have violated your data protection rights.</p>
+</main></body></html>
