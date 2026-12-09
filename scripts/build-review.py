@@ -70,6 +70,7 @@ def main():
         ('remote-privacy', 'Remote Desktop Commander Privacy Policy', 'remote_privacy_policy.md', merge(read(base, 'remote_privacy_policy.md'), read(ads, 'remote_privacy_policy.md'), read(diag, 'remote_privacy_policy.md'))),
         ('website-privacy', 'Website Privacy Policy', 'website_privacy_policy.md', read(ads, 'website_privacy_policy.md')),
         ('cookies', 'Cookie Policy', 'cookie_policy.md', read(ads, 'cookie_policy.md')),
+        ('mcp-privacy', 'Desktop Commander MCP Privacy Policy', 'mcp-privacy-policy.md', read(diag, 'mcp-privacy-policy.md')),
     ]:
         current = read(base, filename)
         diff = changes(current, proposed)
