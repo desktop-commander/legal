@@ -8,7 +8,7 @@
 
 We at Desktop Commander are committed to respecting your privacy and keeping secure any information collected through our software. This privacy policy explains how we collect, use, and protect telemetry data when you use Desktop Commander.
 
-Desktop Commander is an open-source MCP (Model Context Protocol) server that runs locally on your machine. This policy applies to the optional telemetry data we collect to improve the application. Desktop Commander does not require an account and can be used anonymously. If you also use Remote Desktop Commander, the [Remote Desktop Commander Privacy Policy](https://legal.desktopcommander.app/#/remote_privacy_policy) explains how the Remote service handles your data.
+Desktop Commander is an open-source MCP (Model Context Protocol) server that runs locally on your machine. This policy applies to the optional telemetry data we collect to improve the application. Used locally, Desktop Commander does not require an account and can be used anonymously. Remote Desktop Commander, which connects your device to our cloud service, requires an account and cannot be used anonymously. The [Remote Desktop Commander Privacy Policy](https://legal.desktopcommander.app/#/remote_privacy_policy) explains how the Remote service handles your data.
 
 ## Data Collection
 
