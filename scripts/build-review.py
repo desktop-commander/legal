@@ -21,8 +21,8 @@ def read(ref, name):
 
 
 def merge(base, ads, diagnostics):
-    # The two PRs change the date independently. Keep the diagnostics draft
-    # placeholders; all remaining text must merge cleanly or generation fails.
+    # The two PRs change the date independently. Keep the diagnostics PR's
+    # date header; all remaining text must merge cleanly or generation fails.
     def without_dates(text):
         return re.sub(r'^\*\*(?:Last updated|Effective):[^\n]*\n(?:\n(?=\*\*Effective:))?', '', text, flags=re.M)
     with tempfile.TemporaryDirectory() as tmp:
@@ -33,7 +33,9 @@ def merge(base, ads, diagnostics):
         if result.returncode:
             raise RuntimeError('Policy merge requires manual review:\n' + result.stdout + result.stderr)
     text = result.stdout
-    return text.replace('# Privacy Policy for Remote Desktop Commander\n', '# Privacy Policy for Remote Desktop Commander\n\n**Last updated: [to be confirmed]**\n\n**Effective: [to be confirmed following advance notice]**', 1)
+    last = re.search(r'^\*\*Last updated:[^\n]*', diagnostics, flags=re.M).group(0)
+    effective = re.search(r'^\*\*Effective:[^\n]*', diagnostics, flags=re.M).group(0)
+    return text.replace('# Privacy Policy for Remote Desktop Commander\n', f'# Privacy Policy for Remote Desktop Commander\n\n{last}\n\n{effective}', 1)
 
 
 def blocks(text):
