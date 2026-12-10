@@ -1,8 +1,9 @@
 
 // --- CONFIGURATION ---
 const routes = {
-    '/': 'terms_of_service.md',
-    '/terms_of_service': 'terms_of_service.md',
+    '/': 'terms_of_service_service_diagnostics.md',
+    '/terms_of_service': 'terms_of_service_service_diagnostics.md',
+    '/terms_of_service_2026_08_01': 'terms_of_service.md',
     '/terms_of_service_2026_11_09': 'terms_of_service_2026_11_09.md',
     '/privacy_desktop_commander_mcp': 'mcp-privacy-policy.md',
     '/privacy_desktop_commander_app': 'desktop_commander_privacy_policy.md',
@@ -16,7 +17,7 @@ const routes = {
 
 const menuItems = [
     { "title": "Terms of Service", "url": "/terms_of_service" },
-    { "title": "Updated Terms of Service, effective 9 November 2026", "url": "/terms_of_service_2026_11_09" },
+    { "title": "Previous Terms of Service, apply to existing users until 24 December 2026", "url": "/terms_of_service_2026_11_09" },
     { "title": "Privacy Policy for Desktop Commander MCP", "url": "/privacy_desktop_commander_mcp" },
     { "title": "Privacy Policy for Desktop Commander App", "url": "/privacy_desktop_commander_app" },
     { "title": "Privacy Policy for Remote Desktop Commander", "url": "/remote_privacy_policy" },
@@ -49,6 +50,7 @@ function loadContent(path) {
     const markdownFile = routes[path] || routes['/404'];
     const unlistedTitles = {
         "/context_privacy_policy": "Privacy Policy for Context Commander",
+        "/terms_of_service_2026_08_01": "Terms of Service, 1 August 2026 version",
         "/context_terms": "Context Commander — Additional Terms of Service"
     };
     const pageTitle = menuItems.find(item => item.url === path)?.title || unlistedTitles[path] || "Document";

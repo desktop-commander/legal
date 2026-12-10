@@ -1,12 +1,14 @@
 # Privacy Policy for Desktop Commander
 
-**Last updated: December 11, 2025**
+**Last updated: December 10, 2026**
+
+**Effective: December 10, 2026 for new users and December 24, 2026 for existing users**
 
 ## Introduction
 
 We at Desktop Commander are committed to respecting your privacy and keeping secure any information collected through our software. This privacy policy explains how we collect, use, and protect telemetry data when you use Desktop Commander.
 
-Desktop Commander is an open-source MCP (Model Context Protocol) server that runs locally on your machine. This policy applies to the optional telemetry data we collect to improve the application.
+Desktop Commander is an open-source MCP (Model Context Protocol) server that runs locally on your machine. This policy applies to the optional telemetry data we collect to improve the application. Used locally, Desktop Commander does not require an account and can be used anonymously. Remote Desktop Commander, which connects your device to our cloud service, requires an account and cannot be used anonymously. The [Remote Desktop Commander Privacy Policy](https://legal.desktopcommander.app/#/remote_privacy_policy) explains how the Remote service handles your data.
 
 ## Data Collection
 
@@ -71,9 +73,11 @@ We explicitly DO NOT collect:
 - **Personal information**: Any personally identifiable information
 - **Sensitive data**: We do not knowingly collect sensitive or special category personal information
 
+Tools run locally on your device. Telemetry does not include the inputs or outputs of those tools, such as file contents, file paths, command arguments or results, and we do not use that content for analytics, product improvement or AI model training.
+
 ### IP Addresses
 
-We do not store or have access to IP addresses. Our analytics provider (Google Analytics) receives IP addresses as part of standard HTTPS requests but automatically anonymizes them before storage. We do not have access to this data in any form.
+Our telemetry service receives IP addresses as part of standard HTTPS requests, but does not store them. Telemetry data stored in BigQuery does not include IP addresses.
 
 ### Children
 
@@ -96,7 +100,7 @@ We may aggregate or de-identify data so that it no longer identifies any individ
 
 We may share your data in the following circumstances:
 
-**Service Providers**: We use Google Analytics 4 to process telemetry data. Data is sent securely via HTTPS to Google's servers. We have appropriate data processing agreements in place with our service providers. Google's privacy policy applies to their processing: https://policies.google.com/privacy
+**Service Providers**: Telemetry is sent securely via HTTPS to our own telemetry service and stored in Google Cloud (BigQuery). Google processes this data on our behalf under its data processing terms: https://cloud.google.com/terms/data-processing-addendum
 
 **Legal Compliance**: We may disclose data if required to comply with applicable laws, regulations, or legal processes, or to protect the rights, safety, or property of users or others.
 
@@ -110,7 +114,7 @@ Desktop Commander processes telemetry data on servers located in various jurisdi
 
 ## Data Retention
 
-Telemetry data is retained for a period of 14 months, after which it is automatically deleted from Google Analytics. When data is no longer needed, we follow procedures to delete or anonymize it in compliance with applicable laws.
+Telemetry data is retained for up to 12 months, after which it is automatically deleted. When data is no longer needed, we follow procedures to delete or anonymize it in compliance with applicable laws.
 
 ## Security
 
@@ -138,14 +142,14 @@ Depending on where you live and the laws that apply, you may have certain rights
 
 **Exercising Your Rights**
 
-The most effective way to exercise your privacy rights is to disable telemetry as described above. Once disabled, no further data will be collected, and any existing data will be automatically deleted after our 14-month retention period.
+The most effective way to exercise your privacy rights is to disable telemetry as described above. Once disabled, no further data will be collected, and any existing data will be automatically deleted at the end of our retention period.
 
 **Why we cannot process UUID-based data requests**: Privacy laws require us to verify the identity of individuals before fulfilling access or deletion requests. Because we collect no identifying information (no email, name, IP address, machine ID, or account), we have no way to verify that someone requesting data for a particular UUID is actually the person that UUID belongs to. Processing unverifiable requests could inadvertently expose or delete another person's data.
 
 **What this means for you**:
 - Your privacy is protected by design: we cannot identify you, and neither can anyone else
 - To stop future data collection: disable telemetry in your config
-- To ensure old data is removed: it will automatically purge after 14 months
+- To ensure old data is removed: it will automatically purge at the end of our retention period
 - If you uninstall Desktop Commander and delete your config file, there is no way to link any stored analytics data back to you
 
 ## Changes to This Policy
