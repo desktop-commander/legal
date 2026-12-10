@@ -1,6 +1,6 @@
 # Cookie Policy - Desktop Commander
 
-**Last updated:** December 9, 2026
+**Last updated:** December 10, 2026
 
 ## What are cookies?
 
