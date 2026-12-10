@@ -17,7 +17,7 @@ const routes = {
 
 const menuItems = [
     { "title": "Terms of Service", "url": "/terms_of_service" },
-    { "title": "Previous Terms of Service, apply to existing users until 23 December 2026", "url": "/terms_of_service_2026_11_09" },
+    { "title": "Previous Terms of Service, apply to existing users until 24 December 2026", "url": "/terms_of_service_2026_11_09" },
     { "title": "Privacy Policy for Desktop Commander MCP", "url": "/privacy_desktop_commander_mcp" },
     { "title": "Privacy Policy for Desktop Commander App", "url": "/privacy_desktop_commander_app" },
     { "title": "Privacy Policy for Remote Desktop Commander", "url": "/remote_privacy_policy" },

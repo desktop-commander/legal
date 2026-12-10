@@ -1,7 +1,7 @@
 # Terms of Service
 
-**Last Updated: December 9, 2026**\
-**Effective: December 9, 2026 for new users and December 23, 2026 for existing users**
+**Last Updated: December 10, 2026**\
+**Effective: December 10, 2026 for new users and December 24, 2026 for existing users**
 
 Welcome, and thank you for your interest in Desktop Commander SIA (“Desktop Commander,” “we,” or “us”). These Terms of Service (“Terms”) govern your access to and use of Desktop Commander’s software, platform, APIs, documentation, website https://desktopcommander.app, and related tools (collectively, the “Service”). By using the Service, you agree to these Terms.
 
